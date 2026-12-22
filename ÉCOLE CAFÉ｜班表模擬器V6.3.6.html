@@ -5828,7 +5828,7 @@
             document.getElementById('loadingOverlay').style.display = 'flex';
             try {
                 const canvas = await html2canvas(card, { scale: 2, backgroundColor: '#ffffff', useCORS: true });
-                await shareOrDownloadCanvas(canvas, `EcoleCafe_內外場配置_${currentYearMonth}-${String(day).padStart(2, '0')}.jpg`);
+                await shareOrDownloadCanvas(canvas, `早安～EcoleCafe_內外場今日站別_${currentYearMonth}-${String(day).padStart(2, '0')}`);
             } catch (err) {
                 console.error('單日配置圖匯出失敗:', err);
                 alertCustom('配置圖匯出發生錯誤，請重新再試。');
